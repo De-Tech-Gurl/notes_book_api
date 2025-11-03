@@ -1,0 +1,27 @@
+PROJECT STRUCTURE
+project-root/
+│
+├── app/
+│   ├── Http/
+│   │   ├── Controllers/
+│   │   │   ├── AuthController.php        ← handles register/login/logout
+│   │   │   ├── NoteController.php        ← CRUD for notes
+│   │   │   └── BookController.php        ← CRUD for books
+│   │   └── Middleware/
+│   └── Models/
+│       ├── User.php
+│       ├── Note.php                      ← model for notes
+│       └── Book.php                      ← model for books
+│
+├── database/
+│   └── migrations/
+│       ├── create_users_table.php
+│       ├── create_notes_table.php
+│       └── create_books_table.php
+│
+├── routes/
+│   └── api.php                           ← all API routes go here
+│
+├── .env                                 ← DB settings, app URL, etc.
+├── composer.json
+└── README.md
